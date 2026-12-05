@@ -1,0 +1,2 @@
+Main-Class: nebulapdf.Main
+Enable-Native-Access: ALL-UNNAMED
